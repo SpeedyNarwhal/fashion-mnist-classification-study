@@ -1,0 +1,18 @@
+# Datasets downloaded by torchvision
+data/
+
+# Outputs written by the transfer-learning section
+results_q8_q9/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
